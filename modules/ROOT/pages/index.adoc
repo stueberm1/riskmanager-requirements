@@ -1,0 +1,3 @@
+= Anforderungsanalyse
+
+Dieser Abschnitt enthält die Produktvision und grundsätzlichen Ziele des risk-managers. Diese dienen als Grundlage für die Erstellung und Priorisierung des Backlogs.
