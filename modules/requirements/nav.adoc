@@ -1,0 +1,20 @@
+// header file for req42-framework,
+// including all help texts
+//
+// ====================================
+.System Anforderungen
+
+:numbered:
+
+* xref:requirements:01_Visionen-Ziele.adoc[1. Visionen und Ziele]
+* xref:requirements:02_Stakeholder.adoc[2. Stakeholder]
+* xref:requirements:03_Scope-Abgrenzung.adoc[3. Scope-Abgrenzung]
+* xref:requirements:04_Product-Backlog.adoc[4. Product-Backlog]
+* xref:requirements:05_Modelle-zur-Unterstuetzung.adoc[5. Modelle zur Unterstützung]
+* xref:requirements:06_Qualitaetsanforderungen.adoc[6. Qualitätsanforderungen]
+* xref:requirements:07_Randbedingungen.adoc[7. Randbedingungen]
+* xref:requirements:08_Domaenenbegriffe.adoc[8. Domänenbegriffe]
+* xref:requirements:09_Betriebsmittel-und-Personal.adoc[9. Betriebsmittel und Personal]
+* xref:requirements:10_Teamstruktur.adoc[10. Teamstruktur]
+* xref:requirements:11_Roadmaps.adoc[11. Roadmaps]
+* xref:requirements:12_Risiken-und-Annahmen.adoc[12. Risiken und Annahmen]

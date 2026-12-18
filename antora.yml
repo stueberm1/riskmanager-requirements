@@ -1,0 +1,12 @@
+name: risk-manager-requirements
+title: risk-manager Anforderungen
+version: 0.1
+nav:
+- modules/requirements/nav.adoc
+asciidoc:
+  attributes:
+    toc-title: table of contents
+
+    # enable table-of-contents
+    toc: left
+    toclevels: 4

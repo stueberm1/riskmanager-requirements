@@ -1,0 +1,43 @@
+[[section-Stakeholder]]
+== Stakeholder
+
+ifdef::req42help[]
+[role="req42help"]
+****
+.Inhalt
+Eine (priorisierte) Liste Ihrer Stakeholder, zusammen Angaben, wo diese Stakeholder bei der Analysearbeit helfen (oder hindern) können.
+
+.Motivation
+Stakeholder sind die wichtigsten Quellen für Anforderungen. Deshalb sollten Sie diese kennen und dokumentieren. Sie müssen wissen, wer davon Ihnen wobei helfen oder Sie in welcher Form behindern kann. 
+Sie müssen wissen, wer welchen Einfluss hat – und bei unterschiedlichen Meinungen müssen Sie vermitteln oder entscheiden.
+
+Ohne explizit identifizierte Stakeholder ist das alles schwierig.
+
+.Notationen/Tools
+
+* Tabellen oder Listen (einfache Form)
+* Evtl. Stakeholder-Map (komplexere Form)
+
+Nachfolgend haben wir als Beispiel eine einfache Stakeholder-Liste eingefügt.
+
+Die Reihenfolge "Rolle vor Person" ist bewusst gewählt. Diese Reihenfolge hat sich bewährt da Anforderungen normalerweise immer Bedarfe aus Sicht einer Rolle darstellen, die Person, welche die Rolle einnimmt während des Projektes aber durchaus wechseln kann. 
+
+Sie können bei Bedarf auch gerne weitere Spalten hinzufügen (Kontaktdaten, …) – bedenken Sie aber den Aufwand für deren Pflege.
+
+// .Weiterführende Informationen
+// 
+// Siehe https://docs.req42.de/section-xxx in der online-Dokumentation (auf Englisch!).
+
+****
+endif::req42help[]
+
+[cols="10h,12,20,20" options="header"]
+|===
+|Rolle |Person |Thema |Einfluss
+|Product Owner / Produktmanagement | _<Person-1>_ | Transparenz über „Zinsen“ (Verlangsamung neuer Features) und fundierte Priorisierung gegen Fach-Features. | _<Einfluss-1>_
+| Entwicklungsteam| _<Person-2>_ | Sichtbare Erfassung von Reibungspunkten im Code, ohne dass sie im Tagesgeschäft untergehen; realistische Planung von Refactorings. | _<Einfluss-2>_
+|Projektleitung / Management / Budgetverantwortliche | _<Person-3>_ | Nachvollziehbarkeit von Investitionen (Warum wird Sprint-Kapazität in „Nicht-Sichtbares“ gesteckt?) und Risikoabsicherung. | _<Einfluss_3>_
+|Betrieb / SRE / Ops|_<Person-4>_ | Vermeidung von Störungen, Wartungsaufwand und nächtlichen Eskalationen. | _<Einfluss_4>_
+|Sicherheit / Compliance / Audit | _<Person-5>_ | Nachweisbarer Umgang mit Schwachstellen, veralteten Abhängigkeiten oder bewussten Risikoakzeptanzen. | _<Einfluss-5>_
+|Kunden / Auftraggeber (je nach Projektkontext)| _<Person-6>_ | Verlässliche Lieferfähigkeit, Wartbarkeit und Zukunftssicherheit des bezahlten Systems. | _<Einfluss-7>_
+|===

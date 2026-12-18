@@ -1,0 +1,29 @@
+@startuml "business-context"
+left to right direction
+
+skinparam ComponentStyle uml2
+skinparam Shadowing false
+skinparam componentTextAlignment center
+skinparam linetype ortho
+component "<center>//project-management-tool//\n{abstract}" as ClientSystem <<Actor>>
+
+
+component "risk-manager-http" AS RemoteInterface <<extension>> {
+portin "http-api" as p_rest
+portout "api-adapter" as p_system_connector
+}
+
+component "risk-manager" as System <<system>> {
+     port "api" as p_api
+     portout "storage" as po_storage
+}
+
+component "risk-storage {abstract}" as RiskStorage <<extension>> {
+     port "persistence-adapter" as p_persistence
+}
+
+ClientSystem .down..> p_rest : <<flow>> "Risiko erfassen/bearbeiten"
+ClientSystem <..down. p_rest: <<flow>> "Risiko abrufen"
+p_system_connector .down.> p_api <<flow>>
+p_persistence <.up. po_storage : <<flow>> "Zustand sichern"
+@enduml

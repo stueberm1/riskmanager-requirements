@@ -1,0 +1,63 @@
+@startuml
+mainframe **class** Risiko-Analysemodell
+
+abstract class Risiko {
+  - titel : String
+  - beschreibung : String
+  - eintrittsWahrscheinlichkeit : Wahrscheinlichkeit
+  - restRisiko : Risikoschwere [0..1]
+  - verantwortlicher : String [0..1]
+  - akzeptanz : Risikoakzeptanz [0..1]
+  --
+  + {abstract} bewerten(w : Wahrscheinlichkeit) : void
+  + {abstract} massnahmeBeauftragen(verantwortlicher : String) : void
+  + {abstract} akzeptanzErteilen(akzeptanz : Risikoakzeptanz) : void
+  + {abstract} massnahmeAbschliessen() : void
+  + {abstract} alsEingetretenMelden() : void
+  + {abstract} schliessen(grund : String) : void
+  + {abstract} pruefeReviewFaelligkeit() : void
+}
+
+class Risikoakzeptanz <<ValueObject>> {
+  - begruendung : String
+  - reviewTermin : Datum
+}
+
+abstract class Massnahmenplan <<ValueObject>> {
+  - beschreibung : String
+  - ziel : String
+}
+
+class Mitigationsplan <<ValueObject>> {
+}
+
+class Notfallplan <<ValueObject>> {
+}
+
+enum Wahrscheinlichkeit {
+  SEHR_GERING
+  GERING
+  MITTEL
+  HOCH
+  SEHR_HOCH
+}
+
+enum Risikoschwere {
+  NIEDRIG
+  MITTEL
+  HOCH
+  KRITISCH
+}
+
+Risiko *--> "0..1" Risikoakzeptanz : akzeptanz
+Risiko *--> "0..1" Mitigationsplan : mitigation
+Risiko *--> "0..1" Notfallplan : notfallplan
+
+Massnahmenplan <|-- Mitigationsplan
+Massnahmenplan <|-- Notfallplan
+
+Risiko ..> Wahrscheinlichkeit
+Risiko ..> Risikoschwere
+
+
+@enduml

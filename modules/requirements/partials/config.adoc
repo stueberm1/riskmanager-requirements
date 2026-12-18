@@ -1,0 +1,33 @@
+// asciidoc settings for DE (German)
+// ==================================
+// toc-title definition MUST appear in the document header which ends after the
+// first blank line following the document title
+// https://discuss.asciidoctor.org/toc-title-Attribute-has-no-effect-tp1787p1797.html
+:toc-title: Inhaltsverzeichnis
+
+// enable table-of-contents
+:toc:
+
+:caution-caption: Achtung
+:important-caption: Wichtig
+:note-caption: Hinweis
+:tip-caption: Tip
+:warning-caption: Warnung
+
+:appendix-caption: Anhang
+:example-caption: Beispiel
+:figure-caption: Abbildung
+:table-caption: Tabelle
+
+// where are images located?
+:imagesdir: ./images
+
+// Hilfetexte anzeigen; arc42-generator entfernt sie für die plain-Version
+:req42help:
+
+// Template-Version, falls die Quellen ohne version.properties gerendert
+// werden (z. B. der asciidoc-Download oder docToolchain).
+// Muss mit DE/version.properties übereinstimmen!
+ifndef::revnumber[:revnumber: 2.0.2-DE]
+ifndef::revdate[:revdate: September 2026]
+ifndef::revremark[:revremark: (asciidoc-based)]

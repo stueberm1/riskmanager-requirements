@@ -1,0 +1,46 @@
+@startuml
+'https://plantuml.com/state-diagram
+mainframe sm risk
+state Identifiziert {
+}
+
+state Bewertet {
+}
+
+state InBearbeitung {
+}
+
+state Akzeptiert
+
+state Überwacht
+
+state Eingetreten {
+  Eingetreten : entry / IssueAnlegen
+  Eingetreten : entry / NotfallplanAktivieren
+}
+
+
+[*] --> Identifiziert
+Identifiziert --> Bewertet : BewertungAbgeschlossen
+Bewertet --> InBearbeitung : MaßnahmeBeauftragt
+Bewertet --> Akzeptiert : AkzeptanzErteilt
+Bewertet --> Geschlossen : RelevanzEntfallen
+
+InBearbeitung --> Überwacht : MaßnahmeAbgeschlossen
+InBearbeitung --> Geschlossen : RisikoEliminiert
+
+Überwacht --> Bewertet : ReviewTerminErreicht
+Überwacht --> Geschlossen : GültigkeitAbgelaufen
+
+Akzeptiert --> Bewertet : ReviewTerminErreicht
+Akzeptiert --> Geschlossen : GültigkeitAbgelaufen
+
+Bewertet --> Eingetreten : RisikoEingetreten
+InBearbeitung --> Eingetreten : RisikoEingetreten
+Überwacht --> Eingetreten : RisikoEingetreten
+Akzeptiert --> Eingetreten : RisikoEingetreten
+
+Eingetreten --> [*]
+Geschlossen --> [*]
+
+@enduml
