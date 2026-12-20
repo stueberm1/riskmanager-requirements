@@ -28,7 +28,7 @@ abstract class Massnahmenplan <<ValueObject>> {
   - ziel : String
 }
 
-class Mitigationsplan <<ValueObject>> {
+class Risikominderung <<ValueObject>> {
 }
 
 class Notfallplan <<ValueObject>> {
@@ -50,10 +50,10 @@ enum Risikoschwere {
 }
 
 Risiko *--> "0..1" Risikoakzeptanz : akzeptanz
-Risiko *--> "0..1" Mitigationsplan : mitigation
+Risiko *--> "0..1" Risikominderung : mitigation
 Risiko *--> "0..1" Notfallplan : notfallplan
 
-Massnahmenplan <|-- Mitigationsplan
+Massnahmenplan <|-- Risikominderung
 Massnahmenplan <|-- Notfallplan
 
 Risiko ..> Wahrscheinlichkeit

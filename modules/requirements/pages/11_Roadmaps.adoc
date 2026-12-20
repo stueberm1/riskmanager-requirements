@@ -23,6 +23,5 @@ Was auch immer Sie als Planungswerkzeug im Einsatz haben oder was Ihnen erlaubt,
 ****
 endif::req42help[]
 
-_< Hier Ihre Planung einfügen >_
-
+Die Roadmap ist integraler Bestandteil der Planung und daher ebenfalls in https://github.com/users/stueberm1/projects/1/views/4[Github-Projects] untergebracht.
 
