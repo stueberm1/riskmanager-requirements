@@ -27,11 +27,27 @@ Einfache Listen, Tabellen
 endif::req42help[]
 
 === Budget
-Der Riskmanager ist ein praktisches Freizeitprojekt, an dem
+Der Riskmanager ist ein praktisches Freizeitprojekt, an dem aus reiner Freude an der Software in Eigenregie entwickelt wird.
+
+Ein festes Budget existiert nicht, wobei im Einzelfall Eigenmittel beigesteuert werden kann.
 
 === Zeitrahmen/Endtermin
+Im Gegensatz zu einem budgetierten Projekt existiert kein Zeitrahmen. Dadurch kann der Fokus auf dem Handwerk verbleiben.
 
 === Teammitglieder
 (Aufzählung oder aber ein Link auf komplexe Teamstruktur in Abschnitt 10)
 
 === Externe Ressourcen
+
+Als freie Software ohne Beschränkung wird das System in öffentlichen Github-Repositories gehalten.
+
+Um unnötige Reibungsverluste durch Werkzeugintegrationen zu vermeiden, werden auch die übrigen Werkzeuge der Plattform verwendet.
+
+[cols="1,2" options"header"]
+.Übersicht der verwendeten externen Werkzeuge
+|===
+|Werkzeug   | Verwendung
+|https://docs.github.com/de/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects[Projects] | Um das backlog zu verwalten
+|https://docs.github.com/de/actions[Actions] | CI/CD und Dokumentengenerierung
+|https://docs.github.com/de/pages[Pages]| Zur veröffentlichung der Projektdokumentation
+|===
