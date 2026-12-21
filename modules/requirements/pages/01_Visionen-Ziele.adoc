@@ -40,26 +40,14 @@ endif::req42help[]
 .Vision
 Ein fokussiertes Fachwerkzeug, das technische Risiken und Schulden als lebende, überprüfbare Entscheidungen statt als statische Notizen verwaltet – damit nichts unbemerkt verjährt und Maßnahmen genau dort ankommen, wo sie umgesetzt werden.
 
-
-
-
-Zieldefinitionen nach PAM:
-
-Ziel 1: Filterung auf Fokus-Risiken.
-
-Vorteil 1:gezielte und effiziente Behandlung handlungsbedürftiger Risiken
-
-Metrik 1: Verweildauer (Liegezeit) von Risiken im Zustand Neu/Bewertet sinkt
-
-Ziel 2:
-
-Vorteil 2:
-
-Metrik 2: 
-
-Ziel 3:
-
-Vorteil 3:
-
-Metrik 3: 
+[cols="1h,10,10,10" options="header"]
+.Übersicht der Ziele
+|===
+|id | Ziel | Vorteil | Metrik
+|1  |  Filterung auf Fokus-Risiken |gezielte und effiziente Behandlung handlungsbedürftiger Risiken | Verweildauer (Liegezeit) von Risiken im Zustand Neu/Bewertet sinkt auf wenige Stunden
+|2  | Einfache Integration | Der Riskmanager kann in bestehende Dokumentation oder Werkzeuge eingebunden werden und reduziert Ineffizienz  durch Medienbruch | Der Riskmanager (oder wesentliche Teile davon) können innerhalb von einer Woche in ein bestehendes Werkzeug integriert werden
+|3  | Einfache Anpassbarkeit der Storagekomponente | Das Sichern von und der schnelle Zugriff auf Risiken ist wichtig,
+aber wie genau das gechehen soll, hängt vom Projektkontext und sollte Austauschbar sein um so dem Kontext möglich vorgaben zu machen |
+Eine alternative Storagelösung kann innerhalb von einer Woche angebunden werden
+|===
 
