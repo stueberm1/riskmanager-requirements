@@ -28,13 +28,15 @@ endif::req42help[]
 |Akzeptanz      | Ein Risiko kann akzeptiert werden, wenn eine vollständige Eliminierung, (wirtschaftlich betrachtet) unter Berücksichtigug der benötigten und verfügbaren Ressourcen zu Aufwändig wäre oder technisch sogar unmöglich ist. In diesem Fall müssen die Maßnahmen aus dren Notfallplänen regelmäßig geprüft und neu bewertet werden.
 | Eintrittswahrscheinlichkeit | Die Wahrscheinlichkeit (in % oder per Kategorisierung)
 mit der ein erkanntes und erfasstes Risiko zum Problem wird.
+|Fokusrisiko    | Ein Risiko, welches aufgrund seines Status aktive Aufmerksamkeit  (z.B. durch Bearbeitung) benötigt.
 |Massnahmenplan | (Abstrakter) Oberbegriff für jedwede Maßnahme wie mit einem erkannten Risiko umgegangen werden soll. In der Regel teilen sich die Maßnahmen in "Risikominderung"
 und Notfallplanung auf.
 |Risikominderung| Maßnahmen die entweder darauf abzielen die Eintrittswahrscheinlichkeit oder die Problemschwere zu reduzieren und damit gezielt die Auswirkungen des Notfallplans auf das Projekt zu reduzieren.
 |Notfallplan    | Eine definierte Menge von Maßnahmen, die automatisch auszulösen ist, wenn das Risiko zum Problem geworden ist. Dieser Punkt ist zeitkritisch und es darf ab dem auslösenden Ereignis keine Diskussion geben, was zu tun ist.
-|Problem        | Wenn das im Risiko beschriebene auslösende Ereignis eintritt, wird das Risiko zum Problem, das **sofortiger** außerordentlicher Maßnahmen bedarf.
+|Problem        | Wenn das im Risiko beschriebene auslösende Ereignis eintritt, wird das Risiko zum Problem, das **sofortiger** außerordentlicher Maßnahmen bedarf und so Ressourcen von geplanten Dingen abzieht.
 |Problemschwere |  Hypothetisch möglicher Schadensausmaß, wenn das Risiko sich zm Problem entwickelt.
 | Risiko        | Ein mögliches (hypothetisches) Ereignis, weiches bei Eintritt dem Projekt einen gewissen Schaden im Projekt anrichtet, z.B. in dem die Einführung benötigter Features verzögert oder sogar verhindert wird.
 Risiken sind aus sich heraus priorisiert und die Priorisierung leitet sich aus der folgenden Formel ab: stem:[R -> S x P_{"Eintritt"}] ab.
+| Risiko (passiv) | Ein Risiko, welches zwar existiert, welches Aufgrund seines Status aktuell keine unmittelbare Aufmerksamkeit braucht und daher ausgeblendet werden kann.
 | Technische Schuld | Die technische Schuld ist ein Spezialfall des Risikos, bei der die Ursache in früheren Entscheidungen des Teams und nicht in äußeren Einflüssen (wie Budget, Personal oder Infrastruktur) besteht. Es besteht bei der technischen Schuld keine Wertung oder Schuldzuweisung. Ursache können Annahmen gewesen sein, die sich im Nachgang als falsch oder fehlerhaft erwiesen haben oder das sich die Rahmenbedingungen komplett geändert haben. Eine technische Schuld ist kein Versagen, sie ist Erkenntnis. Sie zu ignorieren werden sich allerdings exponential negativ auf den Projekterfolg auswirken (Schuldzinsen)
 |===

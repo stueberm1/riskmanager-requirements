@@ -1,0 +1,30 @@
+@startuml
+'https://plantuml.com/use-case-diagram
+mainframe **uc** Kernanwendungsfälle
+left to right direction
+
+usecase create as "1: Risiko erfassen"
+usecase list as "2: Risiken auflisten
+--
+ExtensionPoint:
+status
+restrisiko
+"
+
+usecase filter as "3: Liste auf Fokusrisiken beschränken"
+usecase read  as "4: Risikodetails anzeigen"
+usecase update as "5: Risko bearbeiten"
+
+usecase addContingencyPlan as "6: Nofallplan bearbeiten"
+usecase addMitigationStrategy as "7: Risikominderungsstrategie bearbeiten"
+
+User  --> (create)
+User --> (list)
+User --> (read)
+User --> (update)
+
+filter ..> list : <<extends>>
+update ..> addContingencyPlan : <<include>>
+update ..> addMitigationStrategy : <<include>>
+
+@enduml

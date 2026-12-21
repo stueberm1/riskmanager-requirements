@@ -28,16 +28,11 @@ Einfache textuelle Szenarien, evtl. nach den Kapiteln des ISO 25010 Qualitätsba
 ****
 endif::req42help[]
 
-_<Text Qualitätsanforderungen bzw. -Szenario 1>_ :
-_<Link auf funktionale Anforderungen bzw. Gültigkeitsbereich>_
-
-_<Text Qualitätsanforderungen bzw. -Szenario 2>_ :
-_<Link auf funktionale Anforderungen bzw. Gültigkeitsbereich>_
-
-_<Text Qualitätsanforderungen bzw. -Szenario 3>_ :
-_<Link auf funktionale Anforderungen bzw. Gültigkeitsbereich>_
- .
- .
- .
-_<Text Qualitätsanforderungen bzw. -Szenario n>_ :
-_<Link auf funktionale Anforderungen bzw. Gültigkeitsbereich>_
+[cols="5, 20, 20"]
+|===
+|Id  | Qualitätszenario | Funktionale Anforderung/Gültigkeitsbereich
+|MA01| Ein Entwickler soll den Riskmanager in ein bestehendes Softwaresystem integrieren und versteht anhand der Entwicklerdokumentation inerhalb eines Tages alle Schnittstellen und Abläufe |
+|MA02| Ein Entwickler wird beauftragt das Standard-Storage-System durch eine Cassandra-DB zu ersetzen und erhält anhand der Beschreibung der Serviceprovider SChnittstelle alle benötigten Informationen um
+zu verstehen, was der Adapter leisten muss |
+|MA03| Ein Entwickler implementiert einen Adapter für ein alternatives Storage-System und kann anhand eines vorhandenen Kompatibilitätskits innerhalb von 2 Minuten den Stand der Umsetzung überprüfen |
+|===

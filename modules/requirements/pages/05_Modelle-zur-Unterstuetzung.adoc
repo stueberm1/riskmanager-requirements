@@ -42,7 +42,6 @@ include::partial$05_modelle/risk-entity.puml[]
 
 _Lebenszyklus eines Risikos_.
 [plantuml, Risikolebenszyklus, svg]
-
 ----
 include::partial$05_modelle/risk-states.puml[]
 ----
@@ -60,8 +59,12 @@ include::partial$05_modelle/risk-states.puml[]
 |Geschlossen   | Das Risiko kann nicht mehr eintreten (z. B. weil das betroffene System abgeschaltet wurde) oder wurde vollständig eliminiert.
 |===
 
-_<hier Diagramm und evtl. Erläuterungen einfügen>_ _<optional: Link zu Epics, Features oder Storys>_
 
+_Die wichtigsten Anwendungsfälle:_
+[plantuml, Wichtige Anwendungsfälle, svg]
+----
+include::partial$05_modelle/important-use-cases.puml[]
+----
 _<Diagrammtitel 2:>_. _<hier Diagramm und evtl. Erläuterungen einfügen>_ _<optional: Link zu Epics, Features oder Storys>_
 
 _<Diagrammtitel 3:>_. _<hier Diagramm und evtl. Erläuterungen einfügen>_ _<optional: Link zu Epics, Features oder Storys>_
